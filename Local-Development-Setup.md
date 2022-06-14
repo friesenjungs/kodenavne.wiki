@@ -11,12 +11,12 @@ In order to work on this project locally it is required to install the following
 
 ## Run the application
 1. Run command `docker-compose up --build -d` in the root scope of the project
-2. Access webserver via `localhost:5001`
+2. Access webserver via [`localhost:5001`](http://localhost:5001)
 
 ## Terminate the application
 1. Run command `docker-compose down` in the root scope of the project
 
-## Using the CI/CD Process to deploy application to [webserver](https://webeng.4kevr.me)
+## Using the CI/CD Process to deploy application to [webserver](https://webeng.4kevr.me)  
 1. Use new branches for the development of new features
 2. Create pull request to main
 3. Ensure that all tests pass
