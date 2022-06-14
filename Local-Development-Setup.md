@@ -1,4 +1,4 @@
-# Local Development Setup
+## Required installations
 In order to work on this project locally it is required to install the following software:
 * For Windows users: WSL2
 * Docker
@@ -6,8 +6,8 @@ In order to work on this project locally it is required to install the following
 ## Setup
 1. Clone the repository
 2. Setup environment variables
-   * create file .env with content from .env.example
-   * decide on a username and password for your database
+   * create file **.env** with content from **.env.example**
+   * decide on values for all the variables (custom)
 
 ## Run the application
 1. Run command `docker-compose up --build -d` in the root scope of the project
@@ -15,6 +15,11 @@ In order to work on this project locally it is required to install the following
 
 ## Terminate the application
 1. Run command `docker-compose down` in the root scope of the project
+
+## Inspect database
+1. While docker containers are running, access pgAdmin via [`localhost:5002`](http://localhost:5002)
+2. Login with your custom credentials defined in **.env** file
+3. Add a new server (database): use `db` as hostname, `5432` as port and your custom username and password defined in .env file
 
 ## Using the CI/CD Process to deploy application to [webserver](https://webeng.4kevr.me)  
 1. Use new branches for the development of new features
