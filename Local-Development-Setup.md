@@ -11,13 +11,13 @@ In order to work on this project locally it is required to install the following
 
 ## Run the application
 1. Run command `docker-compose up --build -d` in the root scope of the project
-2. Access webserver via [`localhost:5001`](http://localhost:5001)
+2. Access webserver via [`localhost:5000`](http://localhost:5000)
 
 ## Terminate the application
 1. Run command `docker-compose down` in the root scope of the project
 
 ## Inspect database
-1. While docker containers are running, access pgAdmin via [`localhost:5002`](http://localhost:5002)
+1. While docker containers are running, access pgAdmin via [`localhost:5001`](http://localhost:5001)
 2. Login with your custom credentials defined in **.env** file
 3. Add a new server (database): use `db` as hostname, `5432` as port and your custom username and password defined in .env file
 
