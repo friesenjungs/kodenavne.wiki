@@ -1,3 +1,5 @@
+## General
+
 Codenames is a game for two teams. There is one spymaster and at least one operative per team. It is played with a grid of 25 words, some of them assigned to one of the teams. Only the spymaster can see which words belong to which team. The spymasters take turns giving a clue to their operative, trying to guide him to guess their team's words. The team that reveals all their words first wins.
 
 ## Roles
