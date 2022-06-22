@@ -1,15 +1,45 @@
-## Project order
+# Projektauftrag
 
-## Phases an milestone plan
+### Projektname
+Codenames
 
-## Risk analysis
+### Projektziel
+Implementierung und Weiterentwicklung von [Codenames](https://codenames.game/)
 
-## Project structure plan
+### Beschreibung:
 
-## Roadmap and critical path
+### Projektlaufzeit und wichtige Meilensteine:
+12.05.2022 - 13.07.2022  
+03.07.2022 [Abgabe Projektmanagement](https://github.com/4KevR/webeng-project-dhbw/milestone/2)  
+13.07.2022 [Projektpräsentation](https://github.com/4KevR/webeng-project-dhbw/milestone/1)
 
-## Product Backlog (with user stories)
+### Auftraggeber und evtl. Kunde:
 
-## Sprint Backlog
+### Projektleiter und Kernteam:
+Projektleiter:  
+Kernteam: [Julian Herzog](https://github.com/Julian702), [Lukas Raaz](https://github.com/Lukas2104), [Tobias Schlicht](https://github.com/memeToasty), [Kevin Wiesner](https://github.com/4KevR)
 
-## Management Status Report
+### Evtl. Lenkungsausschuss (Steering):
+
+### Aufwand/Budget: Ressourcen und Kosten
+
+### Annahmen und Zusagen:
+
+### Risiken und wichtige Gegenmaßnahmen
+Aufgrund der kleinen Teamgröße und der kurzen Projektlaufzeit besteht ein Risiko, dass einzelne Projektmitglieder erkranken und sich die Fertigstellung dadurch verzögert.
+
+### Offene Punkte
+
+# Phases an milestone plan
+
+# Risk analysis
+
+# Project structure plan
+
+# Roadmap and critical path
+
+# Product Backlog (with user stories)
+
+# Sprint Backlog
+
+# Management Status Report
