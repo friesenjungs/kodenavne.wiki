@@ -19,14 +19,16 @@ Implementierung und Weiterentwicklung von [Codenames](https://codenames.game/)
 Projektleiter:  
 Kernteam: [Julian Herzog](https://github.com/Julian702), [Lukas Raaz](https://github.com/Lukas2104), [Tobias Schlicht](https://github.com/memeToasty), [Kevin Wiesner](https://github.com/4KevR)
 
-### Evtl. Lenkungsausschuss (Steering):
+### Lenkungsausschuss (Steering):
+Christoph Häfner als Experte für Webengineering  
+Dr. Arno Mielke als externer Experte für Projektmanagement
 
 ### Aufwand/Budget: Ressourcen und Kosten
 
 ### Annahmen und Zusagen:
 
 ### Risiken und wichtige Gegenmaßnahmen
-Aufgrund der kleinen Teamgröße und der kurzen Projektlaufzeit besteht ein Risiko, dass einzelne Projektmitglieder erkranken und sich die Fertigstellung dadurch verzögert.
+Aufgrund der kleinen Teamgröße und der kurzen Projektlaufzeit kann es schon durch kurze Krankheit einzelner Projektmitglieder zu Verzögerungen kommen.
 
 ### Offene Punkte
 
