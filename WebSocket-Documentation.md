@@ -6,7 +6,7 @@
 | set username | <ul><li>username: String</li></ul> | bool |
 | join | <ul><li>room_code: String</li></ul> | bool |
 | set setting | <ul><li>board_size: {"x": int, "y": int}</li><li>random: bool</li><li>lang: String</li></ul> | bool |
-| set team | <ul><li>team: int</li><li>role: String</li></ul> | bool |
+| set team | <ul><li>team: int</li><li>role: String ("Operative"/"Spymaster")</li></ul> | bool |
 | start game | | |
 | performed operative action | <ul><li>cards: JSON</li></ul> | |
 | performed spymaster action | <ul><li>hint: String</li><li>amount: int</li></ul> | |
