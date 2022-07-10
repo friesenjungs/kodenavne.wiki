@@ -1,4 +1,5 @@
 ## Structure of Documentation
+### High level view of different views and their connection
 ### Tech stack
 #### Backend
 ##### Flask
@@ -6,7 +7,7 @@
 #### Frontend
 ##### Bootstrap
 ##### JS
-### High level view of different views and their connection
+
 ### Layout of pages
 
 ***
